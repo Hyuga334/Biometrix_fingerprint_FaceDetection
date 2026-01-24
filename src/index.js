@@ -27,6 +27,7 @@ ReactDOM.render(
         <Route path="/" exact component={Landing} />
         <Route path="/profile" exact component={Profile} />
         <Route path="/index" exact component={Index} />
+        
 
         {/* fallback */}
         <Redirect to="/" />
