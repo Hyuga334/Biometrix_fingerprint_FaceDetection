@@ -1,6 +1,7 @@
 /* eslint-disable */
 import React from "react";
 import { Link } from "react-router-dom";
+import Logo from "assets/img/logo-hompimpa.png";    
 
 export default function Sidebar() {
   const [collapseShow, setCollapseShow] = React.useState("hidden");
@@ -20,12 +21,20 @@ export default function Sidebar() {
           </button>
 
           {/* Brand */}
-          <Link
-            className="md:block text-left text-blueGray-600 text-sm uppercase font-bold p-4 px-0"
-            to="/admin/dashboard"
-          >
-            HomPimpa
-          </Link>
+          {/* Brand */}
+<Link
+  to="/admin/dashboard"
+  className="md:flex items-center gap-3 text-blueGray-700 px-4 py-4"
+>
+  <img
+    src={Logo}
+    alt="Hompimpa Logo"
+    className="h-8 w-8 object-contain"
+  />
+  <span className="font-bold text-sm uppercase tracking-wide">
+    Hompimpa
+  </span>
+</Link>
 
           {/* Collapse */}
           <div
